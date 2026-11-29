@@ -1,0 +1,2 @@
+V11 – aktualizace V10 GitHub Edition
+Rozbal do kořene repozitáře vedle všech původních JS assetů. Nahraď index.html a 99-game.js; přidej nové 90-v11-assets-*.js. Staré 00–21 soubory ponech. SQL FIX2 není třeba měnit. Všichni klienti musí aktualizovat stejnou verzi. Ctrl+F5 po nasazení.
