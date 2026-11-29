@@ -1,0 +1,1 @@
+DATA["stride"] = 25;

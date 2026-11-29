@@ -4,16 +4,36 @@
 #nickBox{display:block;margin:16px 0 0;font-size:12px;font-weight:bold;letter-spacing:1px;color:#434c51}#nickBox[hidden]{display:none}#nick{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #aeb8bf;background:#f4f6f7;font-size:16px;color:#20242a;outline-color:#637e55}#netStatus{position:absolute;top:15px;left:20px;padding:9px 13px;background:#1a2229e8;color:#fff;font-size:12px;font-weight:bold;border-radius:3px}#playerNames{position:absolute;inset:0;pointer-events:none;overflow:hidden}#playerNames span{position:absolute;transform:translate(-50%,-100%);font-size:14px;font-weight:bold;color:#b9f4ab;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 4px #000;background:#172b1b66;padding:2px 6px;border-radius:2px}#scoreboard{position:absolute;z-index:4;inset:9% 12%;background:#151c21ed;color:#fff;padding:24px;overflow:auto;box-shadow:0 12px 50px #0008;border:1px solid #6c7477;pointer-events:none}#scoreboard[hidden]{display:none}#scoreboard h1{font-size:28px;letter-spacing:1px}#scoreSummary{font-size:12px;color:#b6c1c6;margin:8px 0 18px}#scoreRows{display:grid;grid-template-columns:1fr 1fr;gap:24px}#scoreRows h2{font-size:16px;letter-spacing:2px;color:#d7e5d0}#scoreRows section:nth-child(2) h2{color:#d4cbb7}#scoreRows table{width:100%;border-collapse:collapse;font-size:14px}#scoreRows td,#scoreRows th{padding:9px;border-bottom:1px solid #ffffff20;text-align:right}#scoreRows td:first-child,#scoreRows th:first-child{text-align:left;overflow-wrap:anywhere}#scoreRows th{font-size:11px;color:#aab8bf}#scoreRows .self{background:#43634499}#scoreboard footer{font-size:12px;color:#aab8bf;margin-top:16px}
 #mapHud{position:absolute;left:22px;bottom:140px;width:210px;height:210px;filter:drop-shadow(0 2px 3px #0008)}#mapHud canvas{width:100%;height:100%}#mapHud small{position:absolute;bottom:-12px;left:0;right:0;text-align:center;color:#e4d8b8;font:bold 10px Arial;text-shadow:1px 1px #000}#scoreboard{inset:12% 13%;background:#151610d9;border:1px solid #a9a28b;border-radius:0;box-shadow:none;padding:18px 24px;font-family:Arial,sans-serif;color:#e5dfc8}#scoreboard h1{font-size:24px;letter-spacing:1px;color:#e3ddc2;text-shadow:1px 2px #000}#scoreRows{grid-template-columns:1fr;gap:12px}#scoreRows h2{display:flex;align-items:center;gap:10px;background:#515744aa;padding:5px 8px;margin:0;color:#e7e3cf}#scoreRows section:nth-child(2) h2{background:#625449aa;color:#e7e3cf}#scoreRows h2 img{height:30px;width:30px;object-fit:contain}#scoreRows td,#scoreRows th{padding:4px 9px;border-bottom:1px solid #a9a28b25}#scoreRows th{background:#11130c9c;color:#c3bfa8}#scoreRows .self{background:#777d4c70}#scoreRows th:first-child{width:55%}.top,.panel{border-radius:0;background:#24251ac2;color:#eee8cf;box-shadow:none}#netStatus{border-radius:0;background:#24251ac2;color:#eee8cf} @media(max-height:650px){#mapHud{width:150px;height:150px;bottom:110px}}
 </style></head><body><canvas id="view"></canvas><div id="hud"><div id="damage"></div><div id="playerNames"></div><div id="netStatus">PŘIPOJENÍ…</div><div id="flash"></div><div id="mapHud"><canvas id="radar" width="256" height="256"></canvas><small>CARENTAN XL · SEVER NAHOŘE</small></div><div class="top"><div><div class="tag">USA</div><div class="score" id="scoreP">0</div></div><div class="tag"><span id="left">20 : 20</span><br><span id="personal">TVŮJ TÝM</span></div><div><div class="tag">NĚMECKO</div><div class="score" id="scoreB">0</div></div></div><div class="cross" id="cross"><i></i><i></i><i></i><i></i></div><div id="notice"></div><div class="bottom"><div class="panel"><div class="small">ZDRAVÍ</div><div class="num" id="hp">100</div><div class="bar"><i id="healthBar"></i></div></div><div class="panel"><div class="small" id="weaponName">MOSIN–NAGANT</div><div><span class="num" id="ammo">5</span> <span id="reserve">/ 30</span></div></div></div><div id="hint">WASD · MYŠ · R · SHIFT · MEZERNÍK · TAB · ESC</div><div id="scoreboard" hidden><h1>STATISTIKY BITVY</h1><div id="scoreSummary"></div><div id="scoreRows"></div><footer>Drž TAB · přezdívky soupeřů jsou skryté</footer></div></div><div class="overlay" id="overlay"><div class="menu"><div class="eyebrow">CALL OF DUTY / ONLINE MULTIPLAYER</div><h1>CARENTAN</h1><p id="desc">Normandie · Carentan XL · online týmová bitva · 40 společných botů · respawn po 10 sekundách. Zadej přezdívku a vyber stranu.</p><label id="nickBox" for="nick">PŘEZDÍVKA<input id="nick" maxlength="20" autocomplete="off" placeholder="Tvůj nick"></label><div id="teams"><button id="us" class="side selected">USA · 101. VÝSADKOVÁ · MOSIN</button><button id="de" class="side">NĚMECKO · WEHRMACHT · MP40</button></div><div class="controls">WASD — pohyb · myš — rozhlížení<br>Levé tlačítko — střelba · pravé — míření<br>R — nabití · Shift — běh · mezerník — skok<br>TAB — statistiky · Esc — pauza</div><button id="start" disabled>NAČÍTÁM ASSETY…</button><div id="error"></div></div></div>
-<script src="assets/00-data.js"></script>
-<script src="assets/01-bot.js"></script>
-<script src="assets/02-gun.js"></script>
-<script src="assets/03-viewclips.js"></script>
-<script src="assets/04-sounds.js"></script>
-<script src="assets/05-stride.js"></script>
-<script src="assets/07-ally.js"></script>
-<script src="assets/08-mp40view.js"></script>
-<script src="assets/20-map.js"></script>
-<script src="assets/21-textures-00.js"></script>
-<script src="assets/21-textures-01.js"></script>
-<script src="assets/99-game.js"></script>
+<script src="00-data.js"></script>
+<script src="01-bot-01.js"></script>
+<script src="01-bot-02.js"></script>
+<script src="02-gun-01.js"></script>
+<script src="02-gun-02.js"></script>
+<script src="03-viewclips-01.js"></script>
+<script src="03-viewclips-02.js"></script>
+<script src="03-viewclips-03.js"></script>
+<script src="03-viewclips-04.js"></script>
+<script src="04-sounds-01.js"></script>
+<script src="04-sounds-02.js"></script>
+<script src="05-stride.js"></script>
+<script src="07-ally-01.js"></script>
+<script src="07-ally-02.js"></script>
+<script src="08-mp40view-01.js"></script>
+<script src="08-mp40view-02.js"></script>
+<script src="08-mp40view-03.js"></script>
+<script src="08-mp40view-04.js"></script>
+<script src="08-mp40view-05.js"></script>
+<script src="20-map-01.js"></script>
+<script src="20-map-02.js"></script>
+<script src="21-textures-00-01.js"></script>
+<script src="21-textures-00-02.js"></script>
+<script src="21-textures-00-03.js"></script>
+<script src="21-textures-00-04.js"></script>
+<script src="21-textures-00-05.js"></script>
+<script src="21-textures-01-01.js"></script>
+<script src="21-textures-01-02.js"></script>
+<script src="21-textures-01-03.js"></script>
+<script src="21-textures-01-04.js"></script>
+<script src="21-textures-01-05.js"></script>
+<script src="99-game.js"></script>
 </body></html>
