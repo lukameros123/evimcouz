@@ -1,0 +1,2 @@
+const DATA = {};
+DATA.map = {};
