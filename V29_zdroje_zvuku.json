@@ -1,0 +1,25 @@
+{
+  "archive": "localized_russian_pak1.pk3",
+  "files": {
+    "v29-de_contact-1.wav": "sound/Voiceovers/Generic/Axis/A/ES_Ger_A_001_TheEnemy.wav",
+    "v29-de_contact-2.wav": "sound/Voiceovers/Generic/Axis/B/ES_Ger_B_006_TheEnemy.wav",
+    "v29-de_contact-3.wav": "sound/Voiceovers/Generic/Axis/B/ES_Ger_B_008 alt2_EnemySighted.wav",
+    "v29-de_cover-1.wav": "sound/Voiceovers/Generic/Axis/A/BA_Ger_A_01_TakeCover.wav",
+    "v29-de_cover-2.wav": "sound/Voiceovers/Generic/Axis/B/BA_Ger_B_001_TakeCover.wav",
+    "v29-de_cover-3.wav": "sound/Voiceovers/Generic/Axis/A/BA_Ger_A_04_CoverMe.wav",
+    "v29-de_grenade-1.wav": "sound/Voiceovers/Generic/Axis/A/GA_Ger_A_002_ThrowingGrenade.wav",
+    "v29-de_grenade-2.wav": "sound/Voiceovers/Generic/Axis/B/GA_Ger_B_001_FireInTheHole.wav",
+    "v29-de_pain-1.wav": "sound/Voiceovers/Generic/Axis/B/Pain_Ger_B_002.wav",
+    "v29-de_pain-2.wav": "sound/Voiceovers/Generic/Axis/B/Pain_Ger_B_003.wav",
+    "v29-de_pain-3.wav": "sound/Voiceovers/Generic/Axis/A/Pain_German_E_006.wav",
+    "v29-de_death-1.wav": "sound/Voiceovers/Generic/Axis/C/die01.wav",
+    "v29-de_death-2.wav": "sound/Voiceovers/Generic/Axis/C/die02.wav",
+    "v29-de_death-3.wav": "sound/Voiceovers/Generic/Axis/A/Death_Aargh_G_001.wav",
+    "v29-us_pain-1.wav": "sound/allied/Pain01.wav",
+    "v29-us_pain-2.wav": "sound/allied/Pain05.wav",
+    "v29-us_pain-3.wav": "sound/allied/Pain09.wav",
+    "v29-us_death-1.wav": "sound/allied/Death01.wav",
+    "v29-us_death-2.wav": "sound/allied/Death04.wav",
+    "v29-us_death-3.wav": "sound/allied/Death07.wav"
+  }
+}
