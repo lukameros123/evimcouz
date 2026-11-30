@@ -1,0 +1,1 @@
+V18 kumulativni patch V17+V18 pro instalaci V16. Nahraj HTML/JS/WAV vedle stavajicich souboru. Spust V18_supabase.sql v SQL Editoru, ne V17. Nova samostatna mistnost V18. G = 2 granaty na zivot. Vsechny klienty aktualizuj.
