@@ -1,0 +1,3 @@
+NORMANDIE V15 – update pro GitHub
+Rozbal obě části do jedné složky. Nahraj všechny HTML a JS soubory do stejného adresáře jako starší V10–V14 assety. Přepiš index.html a 99-game.js; starší assety nemaž. Spusť celý V15_supabase.sql v Supabase. Všichni klienti musí používat V15 – vlastní místnost bez přihlašování.
+Průchozí přízemí u původních staveb s otevřenými vstupy; kolize vycházejí z originálních stěn. Vyšší patra a plné schody zatím nejsou podporovány. Vozidla mají obrysové a průběžné kolize na klientovi; databáze není autoritativní fyzikální server. Stav botů, vozidel, HP, respawnů a základní stav animací se sdílí přes RPC. Živé připojení nebylo otestováno. Vizuální fáze nábojnic a částic se počítá lokálně.
