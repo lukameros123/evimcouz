@@ -1,2 +1,1 @@
-V12 patch pro V11 / V10 GitHub Edition. Rozbal do kořene repozitáře. Nahraď index.html, 99-game.js a přidej nové 88-*.jpg a 91-v12-assets-*.js. Zachovej V11 90-v11-assets-*.js i všechny starší soubory. Používej SQL FIX2, beze změn. Všichni klienti musí mít V12. Ctrl+F5 po nasazení.
-Originální menu/loader obrázky, model nábojnice a animace z pak0.pk3. Vlastní HTML menu, síťové efekty a korekce úchopu.
+V13: vyzaduje V10 GitHub + aktualizace V11 a V12. Nove soubory nahraj vedle stavajicich, prepis index.html a 99-game.js. V13_supabase.sql spust v Supabase SQL Editoru, ne na webu. Ctrl+F5.
