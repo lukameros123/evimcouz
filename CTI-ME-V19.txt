@@ -1,0 +1,1 @@
+V19: instaluj na kompletní V18 (nebo V16/V17 se všemi staršími assety). Nahraj index.html a 99-game.js a ponech 97/98 soubory. SQL V18 zůstává stejné; je přiložené pro případ, že ještě nebylo instalováno. Všichni hráči použijí V19.
