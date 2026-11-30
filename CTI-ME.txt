@@ -1,2 +1,2 @@
-V11 – aktualizace V10 GitHub Edition
-Rozbal do kořene repozitáře vedle všech původních JS assetů. Nahraď index.html a 99-game.js; přidej nové 90-v11-assets-*.js. Staré 00–21 soubory ponech. SQL FIX2 není třeba měnit. Všichni klienti musí aktualizovat stejnou verzi. Ctrl+F5 po nasazení.
+V12 patch pro V11 / V10 GitHub Edition. Rozbal do kořene repozitáře. Nahraď index.html, 99-game.js a přidej nové 88-*.jpg a 91-v12-assets-*.js. Zachovej V11 90-v11-assets-*.js i všechny starší soubory. Používej SQL FIX2, beze změn. Všichni klienti musí mít V12. Ctrl+F5 po nasazení.
+Originální menu/loader obrázky, model nábojnice a animace z pak0.pk3. Vlastní HTML menu, síťové efekty a korekce úchopu.
