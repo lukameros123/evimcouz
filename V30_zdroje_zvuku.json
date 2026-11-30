@@ -1,0 +1,82 @@
+{
+  "v30-whiz-01.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby01.wav",
+    "sha256": "f1c3e5a9e7205ac07133d3a292fde7c0704e6c107c38f3bdb7073e5af177b16b"
+  },
+  "v30-whiz-02.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby02.wav",
+    "sha256": "b68705fecf15aaeabb41c9ff2ae665cbc477ea03628ade68d7e7913359efb4dc"
+  },
+  "v30-whiz-03.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby03.wav",
+    "sha256": "ff50ec3792c6105f68e25cf6765e56c0165ac1f2fc008264602fa0f670e0c84e"
+  },
+  "v30-whiz-04.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby04.wav",
+    "sha256": "f31b90f2f57588d528fafd6bb91c73ec3d0f8372830eccc94ff39b3a2f0226c0"
+  },
+  "v30-whiz-05.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby05.wav",
+    "sha256": "b6e0a9c76c8063dbab152ef0d69baa752f1187d037a3b0191656dd2f52e08be8"
+  },
+  "v30-whiz-06.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby06.wav",
+    "sha256": "5018ec7037980b8de1d0241d86abc5c314c117702ebc6767d3b51c2516a23639"
+  },
+  "v30-whiz-07.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby07.wav",
+    "sha256": "447d0035436eee356c69f7ce06b16fddf5a7123c104e37c7b2f385d154012ff9"
+  },
+  "v30-whiz-08.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby08.wav",
+    "sha256": "9dda65c5142ae62119c1443279756b6d7cf7867d27d1c6aa31b99d681916e6e7"
+  },
+  "v30-whiz-09.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby09.wav",
+    "sha256": "2079e0d774941988fb56b4f4cdcd29c3f93dc3b78ee4a40efc425355cb186b02"
+  },
+  "v30-whiz-10.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby10.wav",
+    "sha256": "4eaa49fdee24b1f4118f87122f79d5a5b69673e389ed15b752fc0d4433cd807b"
+  },
+  "v30-whiz-11.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby11.wav",
+    "sha256": "522a47c62f497658a666589747cce2360cf722baba6418fef13d54032c12b008"
+  },
+  "v30-whiz-12.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby12.wav",
+    "sha256": "fd2e43c709a70d9e7c374ec2e643833eb2ce6aba5fbd19bc02a3d14506b5dd36"
+  },
+  "v30-whiz-13.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby13.wav",
+    "sha256": "92a4794037f36c40a05be0313da288c12348fcb9899912e25398555f7527c91c"
+  },
+  "v30-whiz-14.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby14.wav",
+    "sha256": "f229922c3d1a7b47efcec2fa93c8bee28b9954740ce73c3ae48b1daa1fd2b95b"
+  },
+  "v30-whiz-15.wav": {
+    "archive": "pak1.pk3",
+    "path": "sound/whizbys/whizby15.wav",
+    "sha256": "5be549949d8b5a593a1548b7eb196c0943ea8189557c34221dbe868c57659ca9"
+  },
+  "v30-brecourt.mp3": {
+    "archive": "pak3.pk3",
+    "path": "sound/ambient/amb_brecourt_ext.mp3",
+    "sha256": "29510cac342af36335bf6d3a39e26d62ccb191433ac9be3e74fbf8b6e945e07a"
+  }
+}
