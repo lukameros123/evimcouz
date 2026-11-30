@@ -1,0 +1,6 @@
+NORMANDIE V14 – update pro GitHub
+Rozbal VŠECHNY části ZIP do jedné složky. Nahraj jejich obsah přímo vedle původních souborů V10–V13 na GitHub. Přepiš index.html a 99-game.js; starší assety nemaž.
+Spusť V14_supabase.sql celý v Supabase SQL Editoru. V14 má vlastní místnost a nepotřebuje Anonymous Sign-Ins. Všichni hráči musí mít V14.
+WASD, myš, R nabití, Shift sprint, C přikrčení, E nastoupit/vystoupit, F herní nálož (USA), TAB statistiky.
+Při řízení WASD, myš rozhlížení, E vystoupení. Zbraň je schovaná.
+Modely a textury jsou z původních archivů CoD; pěší animace jsou exportované originální cykly. Řízení, otáčení částí vozidla, fyzika a síť jsou vlastní rekonstrukce, nikoli port originálního enginu. Živý Supabase test není součástí ověření.
