@@ -1,0 +1,1 @@
+V20 aktualizuje nainstalovanou V19. Rozbal vsechny casti vedle stavajicich souboru, prepis index.html a 99-game.js. Spust V20_supabase.sql v Supabase. V20 pouziva novou databazovou mistnost; vsichni hraci musi aktualizovat.
