@@ -1,0 +1,1 @@
+V21 navazuje na kompletni V20. Nahrajte vsechny HTML/JS soubory do korene stavajiciho webu, ostatni assety ponechte. Spustte V21_supabase.sql. Vsichni hraci musi pouzivat V21. Vlastni logika nove mapy, NPC, letadla a minometu; puvodni modely, zvuky a snimky z CoD.
