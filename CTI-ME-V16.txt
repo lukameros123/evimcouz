@@ -1,0 +1,1 @@
+V16 patch pro kompletně nainstalovanou V15. Nahraj index.html a 99-game.js vedle všech existujících assetů. Spusť celý V16_supabase.sql v Supabase. Nová místnost V16, všichni hráči musí aktualizovat. USA 40 NPC, Německo 20 NPC, pěchota a hráči respawn 10 s, tanky 30 s. Původní assety beze změny.
