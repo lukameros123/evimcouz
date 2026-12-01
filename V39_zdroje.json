@@ -1,0 +1,8 @@
+{
+  "helmet_mesh": "pak0.pk3/xmodelsurfs/gear_US_helmet1",
+  "helmet_attachment": "pak0.pk3/xmodelparts/USAirborne3:tag_helmet",
+  "head_anchor": "pak0.pk3/xmodelsurfs/basehead1:bip01 head",
+  "run": "pak0.pk3/xanim/stand_shoot_run_forward",
+  "walk": "pak0.pk3/xanim/stand_walk_combat_loop_01",
+  "crouch": "pak0.pk3/xanim/crouch_shoot_run_forward"
+}

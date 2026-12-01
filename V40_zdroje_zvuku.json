@@ -1,0 +1,20 @@
+{
+  "archive": "localized_russian_pak1.pk3",
+  "files": {
+    "v40-de_contact-4.wav": "sound/Voiceovers/Generic/Axis/A/ES_Ger_A_005alt_ThereTheyAre.wav",
+    "v40-de_contact-5.wav": "sound/Voiceovers/Generic/Axis/A/ES_Ger_A_006alt_ItsThem.wav",
+    "v40-de_contact-6.wav": "sound/Voiceovers/Generic/Axis/B/ES_Ger_B_001 alt_TheresTheEnemy.wav",
+    "v40-de_contact-7.wav": "sound/Voiceovers/Generic/Axis/A/ES_Ger_A_002alt_Amerikaner.wav",
+    "v40-de_cover-4.wav": "sound/Voiceovers/Generic/Axis/A/BA_Ger_A_1alt_TakeCover.wav",
+    "v40-de_cover-5.wav": "sound/Voiceovers/Generic/Axis/B/BA_Ger_B_001alt_TakeCover.wav",
+    "v40-de_cover-6.wav": "sound/Voiceovers/Generic/Axis/B/BA_Ger_B_004_CoverMe.wav",
+    "v40-de_grenade-3.wav": "sound/Voiceovers/Generic/Axis/A/GA_Ger_A_001_FireInTheHole.wav",
+    "v40-de_grenade-4.wav": "sound/Voiceovers/Generic/Axis/B/GA_Ger_B_002_ThrowingGrenade.wav",
+    "v40-de_fire-1.wav": "sound/Voiceovers/Generic/Axis/A/DS_Ger_A_003_Fire.wav",
+    "v40-de_fire-2.wav": "sound/Voiceovers/Generic/Axis/A/DS_Ger_A_004_OpenFire.wav",
+    "v40-de_fire-3.wav": "sound/Voiceovers/Generic/Axis/A/DS_Ger_A_003alt_Fire.wav",
+    "v40-de_fire-4.wav": "sound/Voiceovers/Generic/Axis/B/DS_Ger_B_003alt_Fire.wav",
+    "v40-de_fire-5.wav": "sound/Voiceovers/Generic/Axis/B/DS_Ger_B_004alt_OpenFire.wav",
+    "v40-de_fire-6.wav": "sound/Voiceovers/Generic/Axis/B/DS_Ger_B_005alt3_Fire.wav"
+  }
+}

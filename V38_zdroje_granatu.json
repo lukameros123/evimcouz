@@ -1,0 +1,17 @@
+{
+  "pak1.pk3": {
+    "sound/weapons/grenade/US_Grenade_Pin.wav": "v38-pin.wav",
+    "sound/weapons/grenade/US_grenade_throw.wav": "v38-us-throw.wav",
+    "sound/weapons/grenade/german_grenade_throw.wav": "v38-de-throw.wav",
+    "sound/weapons/grenade/german_grenade_throw02.wav": "v38-de-throw2.wav",
+    "sound/weapons/grenade/Grenade_Throw.wav": "v38-throw.wav",
+    "sound/weapons/grenade/Grenade_Bounce_Earth01.wav": "v38-earth.wav",
+    "sound/weapons/grenade/Grenade_Bounce_Stone01.wav": "v38-stone.wav",
+    "sound/weapons/grenade/Grenade_Bounce_Wood01.wav": "v38-wood.wav"
+  },
+  "pak2.pk3": {
+    "sound/Explosions/grenade_explo01.wav": "v38-explo1.wav",
+    "sound/Explosions/grenade_explo02.wav": "v38-explo2.wav",
+    "sound/Explosions/grenade_explo03.wav": "v38-explo3.wav"
+  }
+}
