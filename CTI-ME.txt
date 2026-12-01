@@ -1,1 +1,4 @@
-V37: kumulativní patch V22–V37. Původní assety V1–V21 ponech. Nahraj soubory na GitHub, spusť celé V37_supabase.sql, version.json nahraj poslední. Odstraň v36-briefing-de.wav a v36-briefing-us.wav z GitHubu (již se nikde nepoužívají). Úvod 10 sekund bez syntetických hlasů. Všichni klienti musí být V37. Původní zvuky NPC zachovány. Scope využívá původní texturu; nitkový kříž a vykreslení jsou rekonstrukce.
+CoD Normandie V42 – pohyb tanků (spojený patch V38–V42)
+Rozbal do složky hry, přepiš soubory. version.json nahraj jako poslední. Starší assety ponech. SQL V38 se nemění.
+Tiger: 300 jednotek/s silnice, 215 terén; Panzer IV: 320 silnice, 200 terén. Plynulé zrychlení, zpomalení, zatáčení, vliv svahu, zpátečka a průběžná kontrola kolizí. Věže, výzbroj, animace, síťový formát a respawn beze změny.
+Testy: syntaxe JS, simulace pohybu s náhradním terénem a kolizní funkcí, kontrola ZIP. Živý multiplayer a WebGL neověřeny.
