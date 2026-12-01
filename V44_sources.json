@@ -1,0 +1,6 @@
+{
+  "v44-boat-0.png": "pak4.pk3/skins/wood@lifeboat_side.dds",
+  "v44-boat-1.png": "pak4.pk3/skins/wood@lifeboat_floor.dds",
+  "v44-boats.js": "pak0.pk3/xmodelsurfs/ship_lifeboats0 (scaled 1.65 for passenger spacing)",
+  "v44-boat-engine.wav": "pak2.pk3/sound/vehicles/Tug_boat_move.wav"
+}

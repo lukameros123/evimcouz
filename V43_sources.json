@@ -1,0 +1,8 @@
+{
+  "v43-water.jpg": "pak0.pk3/textures/sfx/pegasuswater.jpg",
+  "hedgehog model": "pak0.pk3/xmodelsurfs/hedgehog_lp0",
+  "v43-ocean.wav": "pak3.pk3/sound/ambient/amb_ocean.wav",
+  "v43-beach.png": "pak0.pk3/textures/normandy/ground/dirt@oldpacked_large.dds",
+  "v43-hedgehog.png": "pak3.pk3/skins/metal@hedgehogrust.dds",
+  "v43-shore.png": "pak1.pk3/textures/global_use/dirt@shoreline1_1024.dds"
+}

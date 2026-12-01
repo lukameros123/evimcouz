@@ -1,0 +1,1 @@
+V43–V44: aktualizace z V42 nebo V43. Starší assety ponech. Nahraj soubory do stejného adresáře, spusť pouze V44_supabase.sql, version.json nahraj poslední. Carentan: 30 s. Normandie: 30 s plavba + 3 s vylodění. Všichni klienti musí mít V44. Model a textury původní CoD 1, pohyb je vlastní.
