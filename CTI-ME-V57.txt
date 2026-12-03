@@ -1,0 +1,12 @@
+CoD V57 – souhrnná aktualizace V53–V57
+
+1. Ukončete bitvu všech hráčů, počkejte nejméně 12 sekund.
+2. Spusťte celý V57_supabase.sql v Supabase SQL Editoru. Starší SQL již nespouštějte.
+3. Rozbalte do existující instalace hry, ponechte starší assety. Nahrajte version.json jako poslední.
+4. Ctrl+F5 u všech hráčů.
+
+Carentan: USA bez formace, náhodné rozptýlené startovní pozice v západní části mapy.
+30 s do začátku bitvy, 30 vs 30, jeden Tiger. Hráči nahrazují jednotlivé NPC na stejných pozicích.
+Pozice se mění mezi bitvami, ne během odpočtu; minimální rozestup 240 herních jednotek.
+Normandie a německá strana beze změny. Zachovány opravy V54–V56: textury, Flak, animace, dohled, kill feed, obloha a míření.
+Žádné nové modely, textury, zvuky ani animace. Nejde o samostatnou hru.
