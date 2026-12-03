@@ -1,0 +1,66 @@
+{
+  "reload": {
+    "archive": "pak1.pk3",
+    "path": "sound/weapons/flak/flak_reload.wav",
+    "sha256": "cc8f9729776c3bc3754a8838669f4ffe4f91bc30b73d810e8d1d33997a50f942"
+  },
+  "crewWalking": "V47 original patrolwalk_bounce",
+  "crewSpecificAnimations": {
+    "v53-crew-loader-idle.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_loader_idle_antitank",
+      "sha256": "c04f436a6775b09427caed791f5d7b0c3faaf72dd3f3833868eb83a2a7123023",
+      "frames": 66,
+      "fps": 30
+    },
+    "v53-crew-loader-fire.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_loader_fire_antitank",
+      "sha256": "03c7dbd75883c8e71cf9b0249aa2e929ded9e82f684b918928b29f3ab19d0cb6",
+      "frames": 86,
+      "fps": 30
+    },
+    "v53-crew-passer-idle.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_passer_idle",
+      "sha256": "fe03f6afc1f5ec3be2ce962c1b1a9b8a8e83ce01825f82f180489320ceb078e9",
+      "frames": 66,
+      "fps": 30
+    },
+    "v53-crew-passer-fire.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_passer_fire",
+      "sha256": "aefe0dde3ce30bf7264a1eb97da3581abbd07c0a828e5a02e3d544176bae1fc0",
+      "frames": 86,
+      "fps": 30
+    },
+    "v53-crew-ejecter-idle.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_ejecter_idle_antitank",
+      "sha256": "5b843504ed20f7b232ef22f3a16e737d82931484f1054b87e77ae00a3fee22c7",
+      "frames": 66,
+      "fps": 30
+    },
+    "v53-crew-ejecter-fire.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_ejecter_fire_antitank",
+      "sha256": "13799105cf83a0e7778e05c1596322393c52209e05195e80d8724b7c4400bb3b",
+      "frames": 86,
+      "fps": 30
+    },
+    "v53-crew-leader-idle.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_leader_idle",
+      "sha256": "6f949c3f967a89d7bfe898cf3c18c29b5b3ee480b0a1c9a259e3f444320e2887",
+      "frames": 66,
+      "fps": 30
+    },
+    "v53-crew-leader-fire.js": {
+      "archive": "pak0.pk3",
+      "path": "xanim/flak88_leader_fire",
+      "sha256": "f8a0c9509e951bd4fdf3e040721b6e0f833ca312608ab999b6ff95c9f3080a01",
+      "frames": 86,
+      "fps": 30
+    }
+  }
+}

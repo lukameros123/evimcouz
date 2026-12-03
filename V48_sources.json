@@ -1,0 +1,12 @@
+{
+  "v48-concrete.jpg": "pak1.pk3:textures/belgium/walls/concrete@bunkerext.dds",
+  "v48-splash.png": "pak0.pk3:textures/sfx/splashalpha.tga",
+  "v48-water-1.wav": "pak2.pk3:sound/Explosions/mortar_water01.wav",
+  "v48-water-2.wav": "pak2.pk3:sound/Explosions/mortar_water02.wav",
+  "v48-water-3.wav": "pak2.pk3:sound/Explosions/Mortar_water03.wav",
+  "v48-water-4.wav": "pak2.pk3:sound/Explosions/Mortar_water04.wav",
+  "v48-water-5.wav": "pak2.pk3:sound/Explosions/Mortar_Water05.wav",
+  "v48-water-6.wav": "pak2.pk3:sound/Explosions/Mortar_Water06.wav",
+  "v48-defense.js": "Vlastní geometrie bunkru, původní textura CoD; nejde o původní model.",
+  "v48-boat.js": "V44 původní ship_lifeboats, rozšířený a prodloužený model (1.6× / 1.5×)."
+}

@@ -1,0 +1,6 @@
+{
+  "v52-flak.js": "pak0.pk3:xmodelsurfs/flak88_anti-tank0; xmodel/turret_flak88_static_antitank",
+  "textures": "pak3.pk3:skins/metal@88.dds,metal@88turret.dds; pak4.pk3:skins/metal_masked@88_crank.dds",
+  "sounds": "pak1.pk3:sound/weapons/flak/flak88_fire[02/03].wav",
+  "boat": "V48 original lifeboat geometry, darkened original textures, seat heights from geometry. Existing original crouch idle, not dedicated sitting clip."
+}

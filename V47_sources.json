@@ -1,0 +1,15 @@
+{
+  "archive": "pak0.pk3",
+  "sha256": {
+    "patrolwalk_bounce": "47bb03fa6293d85422ce18dd0d466dee311f3e3c6391c37ba95168aa87b65ae9",
+    "combatrun_forward_3": "c9653dff58fd2490553864c8139484c5d68cc275ca0a498f9ddda6750ad220dd"
+  },
+  "body": [
+    "xmodelparts/german_WehrmactA1",
+    "xmodelsurfs/german_WehrmactA1",
+    "xmodelparts/USAirborne1",
+    "xmodelsurfs/USAirborne1"
+  ],
+  "attachment": "tag_weapon_right",
+  "notes": "Reference frame attachment preserved. World root motion removed for game locomotion."
+}
