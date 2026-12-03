@@ -1,0 +1,1 @@
+V63 – kumulativni aktualizace V54–V63, na V53 nebo novejsi. Nahraj soubory do adresare hry, zachovej starsi assety. Spust V63_supabase.sql v Supabase a zahaj NOVOU bitvu (bez jinych aktivnich hracu). Ctrl+F5. Normandie: sirsi pobřezi, zvetsene a uzemnene puvodni jezky, rozestup lodi a vyssi herni namer Flaku. Bez zmeny limitu 30 vs 30.
