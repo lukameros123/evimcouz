@@ -1,0 +1,4 @@
+CoD Normandie V46 — kumulativní patch V43–V46, pro V42 nebo novější.
+Nahraj soubory do stejného adresáře, version.json poslední. Starší assety zachovej. Pokud máš SQL V44, SQL neměň. Jinak spusť V44_supabase.sql.
+NPC po začátku bitvy běží 10–15 sekund podle deterministického časovače jednotlivých botů, pokud to umožní kolize a stav postavy. Platí pro obě mapy. Při pohybu nestřílejí. Původní animační pózy s namířenou zbraní se nezměnily, převod hlídkových animací není ověřen.
+Výkon: optimalizace průchodnosti úseček přes prostorové sektory a krátkodobá cache směru NPC, kolize se nadále kontrolují. Test 6000 úseček na každé mapě, shodné výsledky s V45. Medián 7 opakování: Carentan 418,9 → 173,6 ms; Normandie 429,8 → 178,1 ms. Test 100 individuálních časovačů: 10,04–14,96 s. Testy jsou lokální Node.js, nikoli měření FPS. Chromium zablokoval otevření lokální hry; živá bitva, WebGL a Supabase nejsou ověřeny.
