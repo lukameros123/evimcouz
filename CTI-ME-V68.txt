@@ -1,0 +1,23 @@
+CoD Normandie V68 — kumulativní aktualizace V67 + V68
+Instalace: rozbal do existující složky hry V63–V67, přepiš soubory.
+Spusť celý V68_supabase.sql v Supabase SQL Editoru. Odpoj všechny hráče,
+po uplynutí 12 sekund obnov hru Ctrl+F5 a zahaj nový zápas.
+
+V68:
+- Žádný 30sekundový odpočet ani čekání po vylodění, na obou mapách.
+- Normandie startuje na pláži, hráči se neuzamykají do lodí.
+- NPC okamžitě postupují; německá pěchota je u obranných pozic, obsluhy jdou k dělům.
+- 20 člunů u břehu; externí GLB s barevnými vrcholy a sklopením rampy, pokud model má rozpoznaný uzel bow-ramp.
+- Zachováno z V67: šířka 16 000, hloubka 6 800, Normandie 50 vs 50 včetně hráčů, Carentan 30 vs 30.
+
+MODEL: Infantry Landing Craft, Polyfork
+https://polyfork.dev/asset/infantry-landing-craft-3a45c5
+GLB: https://polyfork.dev/cdn/infantry-landing-craft-3a45c5.glb
+Licence: https://creativecommons.org/licenses/by/4.0/ (pro sdílení mesh souboru)
+Model není přibalen, protože v pracovním prostředí nebyl přímý soubor dostupný.
+Hra jej zkusí načíst automaticky z CDN; pokud to nefunguje, stáhni bezplatný GLB
+z uvedené stránky a ulož jej jako landing-craft.glb vedle index.html.
+Při nedostupnosti obou zdrojů zůstane stará loď jako nouzová náhrada.
+
+Ověřeno: syntaxe JS, parser na testovacím GLB, transformace rampy a nastavení
+časovače a verze v SQL. Skutečný externí GLB a živý multiplayer nebyly ověřeny.
