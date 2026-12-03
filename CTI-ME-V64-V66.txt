@@ -1,0 +1,10 @@
+CoD Normandie V64–V66
+Kumulativní aktualizace z V63 rovnou na V66
+
+1. Rozbal ZIP do složky se hrou V63 a potvrď přepsání souborů z aktualizace.
+2. V SQL Editoru v Supabase spusť celý soubor V66_supabase.sql.
+3. Po odpojení hráčů počkej alespoň 12 sekund, obnov hru přes Ctrl+F5 a zahaj novou bitvu.
+
+V64 upravuje rozměry Carentanu, spawny, přípravu bitvy a objíždění vozidel tankem.
+V65 upravuje obsluhu Flaku a minometu, náměr hlavní a klidový pohyb postav v menu.
+V66 upravuje lodě, sezení a vylodění, boj NPC z krytu, skalní svah, zákopy a zvuky výbuchů.
