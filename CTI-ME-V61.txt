@@ -1,0 +1,5 @@
+CoD V61 — sloucene aktualizace V54–V61
+Prepis soubory v koreni existujici hry (V53 nebo novejsi, vcetne starsich zakladnich assetu). Spust pouze V61_supabase.sql v Supabase a obnov stranku Ctrl+F5.
+Normandie: 4 Flaky, 5 NPC na kazdy, 6 MG, 2 minomety a 2 pesaci pri nulovem poctu hracu. Hraci nahrazuji NPC.
+Minomet: originalni model, zvuk a obecne animace podrepu; specialni originalni minometny klip chybi.
+Online bitva nebyla overena.
