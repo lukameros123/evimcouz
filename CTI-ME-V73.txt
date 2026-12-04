@@ -1,0 +1,5 @@
+CoD V73 – kumulativni aktualizace V67–V73 pro kompletni V66.
+Prepsat soubory hry; spustit V73_supabase.sql a aktualizovat vsechny klienty.
+Spectator pouze skutecni zivi hraci, mezernik prepina, bez hracu pohybliva kamera nad mapou. Desetisekundovy respawn se serverovym odpocitem; V ukonci rucni spectate.
+Stavajici zvuky a animace zbrani: vzdalenostni zvuk nabijeni ostatnich hracu, animace nabijeni ve spectate, bez nahrad chybejicich zbrani. Garand ma pripravenou podporu samostatneho zvuku z DATA.sounds (garand_ping / garand_clip_eject / garand_clipout / garand_eject), zaznam klipu nebyl v baliku nalezen. Nove kompletni modely, animace a zvuky zbrani nebyly dostupne.
+Volitelne: stahnout skutecnou nahravku CoD1 M1 Garand ping (https://callofduty.fandom.com/wiki/File:M1_Garand_ping_CoD1.ogg), ulozit vedle index.html jako v73-garand-ping.ogg. Hra ji pouzije po posledni rane; pokud soubor chybi, zvuk se neprehrava. Soubor neni soucasti aktualizace.

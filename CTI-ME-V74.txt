@@ -1,0 +1,6 @@
+CoD V74 – kumulativni aktualizace V67–V74 pro kompletni V66.
+Rozbal do slozky hry, prepis soubory. Pokud uz je nainstalovany V73_supabase.sql, SQL znovu nespoustej. Pokud aktualizujes z V66–V72, nainstaluj prilozene V73_supabase.sql. Protokol serveru je nezmeneny (73), verze klienta 74.
+Po smrti pet sekund sledujes vlastni postavu z treti osoby; existujici model a animace smrti; pote do respawnu jen zivi hraci, jinak kamera nad mapou. Desetisekundovy respawn je zachovan. Mrtvoly zustavaji 30 s. Mezernik behem prvnich peti sekund kameru neprepina.
+Hlavni menu: celoobrazovkova 3D scena z herniho Carentanu, po navratu z bitvy aktualni mapa, stavajici model vojaka a vyzbroj, animovani vojaci a kour v pozadi. Scena neovlivnuje multiplayer. Tazenim mysi lze otacet postavu. Pri neuspesnem nacteni sceny se zobrazi samostatny model.
+Zbrane a zvuky: zadne nove soubory, zachovan stav V73. Poznamka k volitelnemu Garand ping viz CTI-ME-V73.txt.
+Kontrola syntaxe JS, struktury HTML, casovani a souradnic kamery a konfigurace menu prosla. Prohlizec v testovacim prostredi blokuje lokalni HTTP stranku (ERR_BLOCKED_BY_ADMINISTRATOR); vizualni vzhled a multiplayer nebyly overeny.
